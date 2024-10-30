@@ -76,3 +76,12 @@ Esse é usado para criar um icone que funciona como botão de ação.
 
 
 ***
+
+<h3>6 - TextButtom </h3>
+Ele exerce a mesma função do IconButton, executa uma função apos ser precionado e ele é apresentado em texto.
+
+<br>Parâmetros:
+
+* child: O widget filho que contém o texto do botão. 
+
+* onPressed: A função que será chamada quando o botão for pressionado. 
