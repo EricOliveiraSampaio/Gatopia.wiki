@@ -58,3 +58,21 @@ Esse é usado para exibir texto na tela, ele possui uma variedade de parâmetros
 
 
 ***
+
+<h3>5 - IconButton</h3>
+Esse é usado para criar um icone que funciona como botão de ação.
+
+<br>Parâmetros:
+
+* icon: O ícone a ser exibido, este é um parâmetro obrigatório.
+
+* onPressed: A função que será chamada quando o botão for pressionado.
+
+* iconSize: Define o tamanho do ícone.
+
+* padding: Define o padding ao redor do ícone.
+
+* alignment: Define o alinhamento do ícone dentro do botão.
+
+
+***
